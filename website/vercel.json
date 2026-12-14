@@ -1,0 +1,26 @@
+{
+  "framework": null,
+  "headers": [
+    {
+      "source": "/app-photos.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors https://app.greenkidsa.com; default-src 'none'; script-src 'self'; connect-src https://kinnor-applications-bucket.s3.us-east-1.amazonaws.com; base-uri 'none'; form-action 'none'"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
+}

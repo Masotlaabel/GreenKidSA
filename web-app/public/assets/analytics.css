@@ -1,0 +1,34 @@
+html:not([data-gk-analytics]) [data-gk-preferences],
+.gksa-consent[hidden],body:has(.auth-overlay) .gksa-consent {display:none}
+footer button[data-gk-preferences] {
+  color:inherit; background:none; border:0; padding:4px 0; font:inherit;
+  text-decoration:underline; text-underline-offset:3px; cursor:pointer;
+}
+.gksa-consent {
+  box-sizing:border-box;position:fixed;z-index:49;right:20px;bottom:20px;
+  width:min(390px,calc(100vw - 40px));padding:20px;border-radius:24px;
+  background:linear-gradient(135deg,rgba(11,68,55,.98),rgba(4,42,36,.97));
+  color:#fff;box-shadow:0 10px 34px #00241f42,inset 0 1px 5px #ffffff40;
+  border:1px solid #b8eedf9c;backdrop-filter:blur(18px);
+  font:400 14px/1.48 Arial,sans-serif;text-align:left;letter-spacing:normal;
+  max-height:85dvh;overflow:auto;
+}
+.gksa-consent strong {font-size:17px;color:#fff;font-weight:700}
+.gksa-consent p {margin:5px 0 14px;color:#dbf5eb;font:inherit}
+.gksa-consent .gksa-actions {display:flex;gap:10px}
+.gksa-consent .gksa-actions button {
+  padding:9px 5px;min-height:44px;flex:1;background:#ffffff12;color:#fff;
+  font:700 14px/1.2 Arial,sans-serif;cursor:pointer;
+  border-radius:24px;border:1px solid #c5f1e5a1;box-shadow:inset 0 1px 5px #ffffff29;
+}
+.gksa-consent .gksa-actions button[data-choice=yes] {background:#bdff5e;color:#082e24}
+.gksa-consent .gksa-actions button:hover {border-color:#fff;box-shadow:0 0 10px #bcf36745}
+.gksa-consent button:focus-visible,footer button[data-gk-preferences]:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+.gksa-consent .gksa-actions button:focus-visible {outline-color:#fff}
+html:has(.gksa-consent:not([hidden])) {scroll-padding-bottom:220px}
+body:has(.gksa-consent:not([hidden])) footer:has([data-gk-preferences]) {padding-bottom:240px}
+@media(max-width:600px) {
+  .gksa-consent {right:12px;width:calc(100vw - 24px);bottom:max(12px,env(safe-area-inset-bottom));padding:15px;border-radius:19px;font-size:13px}
+  .gksa-consent p {margin:3px 0 10px}
+  .gksa-consent .gksa-actions button {font-size:13px}
+}

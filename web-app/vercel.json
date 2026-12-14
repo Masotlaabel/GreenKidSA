@@ -1,0 +1,208 @@
+{
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/api/admin/activity",
+      "destination": "https://www.greenkidsa.com/api/admin/activity"
+    },
+    {
+      "source": "/api/admin/assign",
+      "destination": "https://www.greenkidsa.com/api/admin/assign"
+    },
+    {
+      "source": "/api/admin/drivers",
+      "destination": "https://www.greenkidsa.com/api/admin/drivers"
+    },
+    {
+      "source": "/api/admin/drivers/locations",
+      "destination": "https://www.greenkidsa.com/api/admin/drivers/locations"
+    },
+    {
+      "source": "/api/admin/reports/export",
+      "destination": "https://www.greenkidsa.com/api/admin/reports/export"
+    },
+    {
+      "source": "/api/admin/requests",
+      "destination": "https://www.greenkidsa.com/api/admin/requests"
+    },
+    {
+      "source": "/api/admin/stats",
+      "destination": "https://www.greenkidsa.com/api/admin/stats"
+    },
+    {
+      "source": "/api/admin/trucks",
+      "destination": "https://www.greenkidsa.com/api/admin/trucks"
+    },
+    {
+      "source": "/api/admin/users",
+      "destination": "https://www.greenkidsa.com/api/admin/users"
+    },
+    {
+      "source": "/api/auth",
+      "destination": "https://www.greenkidsa.com/api/auth"
+    },
+    {
+      "source": "/api/driver/jobs",
+      "destination": "https://www.greenkidsa.com/api/driver/jobs"
+    },
+    {
+      "source": "/api/driver/jobs/:id([a-fA-F0-9]{24})/complete",
+      "destination": "https://www.greenkidsa.com/api/driver/jobs/:id/complete"
+    },
+    {
+      "source": "/api/driver/jobs/:id([a-fA-F0-9]{24})/issue",
+      "destination": "https://www.greenkidsa.com/api/driver/jobs/:id/issue"
+    },
+    {
+      "source": "/api/driver/jobs/:id([a-fA-F0-9]{24})/status",
+      "destination": "https://www.greenkidsa.com/api/driver/jobs/:id/status"
+    },
+    {
+      "source": "/api/driver/location",
+      "destination": "https://www.greenkidsa.com/api/driver/location"
+    },
+    {
+      "source": "/api/driver/session",
+      "destination": "https://www.greenkidsa.com/api/driver/session"
+    },
+    {
+      "source": "/api/driver/summary",
+      "destination": "https://www.greenkidsa.com/api/driver/summary"
+    },
+    {
+      "source": "/api/upload-url",
+      "destination": "https://www.greenkidsa.com/api/upload-url"
+    },
+    {
+      "source": "/api/users/:id([a-fA-F0-9]{24})",
+      "destination": "https://www.greenkidsa.com/api/users/:id"
+    },
+    {
+      "source": "/api/users/:id([a-fA-F0-9]{24})/password",
+      "destination": "https://www.greenkidsa.com/api/users/:id/password"
+    },
+    {
+      "source": "/api/waste-requests",
+      "destination": "https://www.greenkidsa.com/api/waste-requests"
+    },
+    {
+      "source": "/api/waste-requests/:id([a-fA-F0-9]{24})",
+      "destination": "https://www.greenkidsa.com/api/waste-requests/:id"
+    },
+    {
+      "source": "/api/waste-requests/all",
+      "destination": "https://www.greenkidsa.com/api/waste-requests/all"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/dashboard.html"
+    },
+    {
+      "source": "/driver",
+      "destination": "/driver.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/sorter",
+      "destination": "/sorter.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/settings",
+      "destination": "/settings.html"
+    },
+    {
+      "source": "/request-collection",
+      "destination": "/request-collection.html"
+    },
+    {
+      "source": "/my-requests",
+      "destination": "/my-requests.html"
+    },
+    {
+      "source": "/rewards",
+      "destination": "/rewards.html"
+    },
+    {
+      "source": "/leaderboard",
+      "destination": "/leaderboard.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/collect",
+      "destination": "/collect.html"
+    },
+    {
+      "source": "/verify",
+      "destination": "/verify.html"
+    },
+    {
+      "source": "/report",
+      "destination": "/report.html"
+    },
+    {
+      "source": "/messages",
+      "destination": "/messages.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/login",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'; frame-src https://greenkidsa.com"
+        }
+      ]
+    },
+    {
+      "source": "/api/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store, max-age=0"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}
